@@ -31,7 +31,7 @@ python -m http.server 8080
 
 ```text
 .
-├── index.html                 # 当前主版本（v1.7.5）脱敏示例版，唯一运行入口
+├── index.html                 # 当前主版本（v1.7.6）脱敏示例版，唯一运行入口
 ├── versions/                  # 历史版本脱敏副本（见 versions/README.md）
 ├── docs/                      # 完整分析与判断规则明细、运行与迭代说明
 │   ├── 01_项目概览与运行说明.md

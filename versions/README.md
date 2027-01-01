@@ -6,9 +6,9 @@
 v1.1.0.html   v1.6.0.html  v1.6.1.html  v1.6.2.html  v1.6.3.html
 v1.6.4.html   v1.6.5.html  v1.6.6.html  v1.6.7.html  v1.6.8.html
 v1.6.9.html   v1.6.10.html
-v1.7.1.html   v1.7.2.html  v1.7.3.html  v1.7.4.html  v1.7.5.html
+v1.7.1.html   v1.7.2.html  v1.7.3.html  v1.7.4.html  v1.7.5.html  v1.7.6.html
 ```
 
-当前主版本位于仓库根目录 [`index.html`](../index.html)（v1.7.5 脱敏示例版）。
+当前主版本位于仓库根目录 [`index.html`](../index.html)（v1.7.6 脱敏示例版）。
 
 所有历史版本均不含有真实游玩数据、个人信息或本地路径；重命名 `*.html` 不会破坏运行环境（各文件完全自包含，不互相引用）。
