@@ -97,7 +97,7 @@ python -m http.server 8080
 
 1. 复制 `examples/sample_seed.json` 中 `games` 数组的条目结构，替换为自己的数据。
 2. 将 JSON 内联回 `index.html` 中的 `const SEED = ...;`。
-3. 愿望单替换 `const WISH_DATA = ...;`；游戏大奖替换 `const AWARDS_HTML = "...";`，保留必要 DOM ID（见 [07 文档](docs/07_愿望单与游戏大奖口径.md)）。
+3. 愿望单替换 `const WISH_DATA = ...;`；游戏大奖的 `const AWARDS_HTML = "...";` 是公开提名名单，可直接保留，只需保留必要 DOM ID（见 [07 文档](docs/07_愿望单与游戏大奖口径.md)）。个人「已玩 / 完成 / 评分」徽章在运行时按台账匹配生成，示例台账无真实记录，因此不会贴个人标记。
 4. 封面放入与 `index.html` 同级的 `images/` 目录，在条目 `cover` 中写相对文件名。
 5. **切勿**把真实姓名、本地绝对路径、账号、令牌、私密笔记写进本仓库或提交记录。
 
