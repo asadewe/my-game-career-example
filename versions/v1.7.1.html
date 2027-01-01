@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="dark">
 <head>
 <script>
 /* Example build isolation: all Web Storage stays in memory only, never shared with any real ledger. */
@@ -4304,8 +4304,8 @@ function restoreBrowseState(){
 }
 
 (function init(){
-  const t=localStorage.getItem("myGameCareer_theme");
-  if(t)document.documentElement.setAttribute("data-theme",t);
+  const t=localStorage.getItem("myGameCareer_theme")||"dark";
+  document.documentElement.setAttribute("data-theme",t);
   ["mainSingle","mainWeb","mainOnline"].forEach(mid=>{
     const m=document.getElementById(mid);
     if(m)m.addEventListener("click",function(e){
