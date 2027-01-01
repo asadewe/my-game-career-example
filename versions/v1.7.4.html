@@ -1,6 +1,26 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
+<script>
+/* Example build isolation: all Web Storage stays in memory only, never shared with any real ledger. */
+(function(){
+  function memStore(){
+    var m=Object.create(null),api={};
+    Object.defineProperties(api,{
+      length:{get:function(){return Object.keys(m).length;}},
+      key:{value:function(i){return Object.keys(m)[i]||null;}},
+      getItem:{value:function(k){return Object.prototype.hasOwnProperty.call(m,String(k))?m[String(k)]:null;}},
+      setItem:{value:function(k,v){m[String(k)]=String(v);}},
+      removeItem:{value:function(k){delete m[String(k)];}},
+      clear:{value:function(){for(var k in m)delete m[k];}}
+    });
+    return api;
+  }
+  try{Object.defineProperty(window,"localStorage",{configurable:true,value:memStore()});}catch(e){}
+  try{Object.defineProperty(window,"sessionStorage",{configurable:true,value:memStore()});}catch(e){}
+})();
+</script>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>我的游戏生涯 · 无内容示例版 v1.7.4</title>
@@ -886,6 +906,7 @@ html:not([data-theme="dark"]) #awardsPage .aw-legacy{border-width:1.5px;box-shad
 #awardsPage.aw-only-played .aw-card:not(.aw-played-card),
 #awardsPage.aw-only-played .aw-lgcard:not(.aw-played-card){display:none!important}
 
+#syncBtn{display:none!important}
 </style>
 </head>
 <body>
@@ -3371,15 +3392,7 @@ function updateSyncBtn(connected){
   const s=b.querySelector("span");if(s)s.textContent=(connected&&autoSyncEnabled)?"已连接·自动同步":"同步到文件";
   b.title=connected?`已绑定本地文件，自动同步${autoSyncEnabled?"开启":"关闭"}（点击可立即写回）`:"把当前数据写回本地 HTML 文件（首次需授权选择文件）";
 }
-async function initSync(){
-  try{autoSyncEnabled=localStorage.getItem("myGameCareer_autoSync")==="1";}catch(e){}
-  fileHandle=await idbGetHandle();
-  if(fileHandle){
-    // 已授权则静默写回一次，保证文件与浏览器一致
-    try{if(await ensurePerm(fileHandle,"readwrite"))await syncWriteBack(true);}catch(e){}
-  }
-  updateSyncBtn(!!fileHandle);
-}
+async function initSync(){updateSyncBtn(false);}
 function parseCSV(text){
   const rows=[];let row=[],cur="",q=false;
   for(let i=0;i<text.length;i++){const c=text[i];
