@@ -1,0 +1,32 @@
+[
+  {
+    "id": 990001,
+    "name": "Sample Wishlist Title A",
+    "dev": "Sample Studio",
+    "pub": "Sample Publisher",
+    "dlc": 0,
+    "added": "",
+    "reason": "示例条目",
+    "tier": "A",
+    "date": "2024-05-01",
+    "multi": false,
+    "url": "https://store.steampowered.com/app/990001/",
+    "img": "",
+    "shot": ""
+  },
+  {
+    "id": 990002,
+    "name": "Sample Wishlist Title B",
+    "dev": "Example Team",
+    "pub": "Sample Publisher",
+    "dlc": 0,
+    "added": "",
+    "reason": "示例条目",
+    "tier": "C",
+    "date": "2025-09-10",
+    "multi": false,
+    "url": "https://store.steampowered.com/app/990002/",
+    "img": "",
+    "shot": ""
+  }
+]

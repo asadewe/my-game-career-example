@@ -1,0 +1,162 @@
+{
+  "options": {
+    "studios": [
+      "示例工作室（Sample Studio）",
+      "示例团队（Example Team）"
+    ],
+    "publishers": [
+      "示例发行商（Sample Publisher）"
+    ],
+    "regions": [
+      "中国",
+      "日本（にほん）",
+      "美国（United States）"
+    ],
+    "statuses": [
+      "在库中",
+      "完成",
+      "无极境",
+      "未开始",
+      "玩不下去"
+    ],
+    "covers": [],
+    "genres": [
+      "动作",
+      "解谜",
+      "策略",
+      "模拟"
+    ],
+    "tags": [],
+    "commoners": [
+      "能",
+      "不能",
+      "无法评价"
+    ],
+    "pvpForceds": [
+      "强制",
+      "不强制"
+    ],
+    "gameTypes": [
+      "2D·0类",
+      "3D·0类"
+    ],
+    "categories": [
+      "single",
+      "web",
+      "online"
+    ],
+    "payModels": [
+      "买断制",
+      "免费+内购",
+      "抽卡/氪金",
+      "月卡/订阅",
+      "免费游玩"
+    ],
+    "opStatuses": [
+      "运营中",
+      "已停服",
+      "测试中",
+      "即将上线"
+    ],
+    "platforms": []
+  },
+  "games": [
+    {
+      "id": 1,
+      "name": "示例游戏甲",
+      "english": "Sample Game Alpha",
+      "alias": "",
+      "studio": "示例工作室（Sample Studio）",
+      "publisher": "示例发行商（Sample Publisher）",
+      "releaseDate": "2024-01-01",
+      "region": "中国",
+      "note": "示例条目：所有字段为占位数据",
+      "cover": "",
+      "status": "完成",
+      "startDate": "2024-01-01",
+      "endDate": "2024-01-10",
+      "rating": 3.5,
+      "playDateRaw": "",
+      "dlc": "",
+      "category": "single",
+      "classifyWhy": "示例",
+      "classifyConf": "high",
+      "payModel": "买断制",
+      "opStatus": "",
+      "commoner": "",
+      "f2pEval": "",
+      "genre": "解谜|策略",
+      "platform": "",
+      "tags": "",
+      "year": "2024",
+      "pvpForced": "",
+      "gameType": "",
+      "pending": false
+    },
+    {
+      "id": 2,
+      "name": "示例游戏乙",
+      "english": "Sample Game Beta",
+      "alias": "",
+      "studio": "示例团队（Example Team）",
+      "publisher": "示例发行商（Sample Publisher）",
+      "releaseDate": "2025-06-15",
+      "region": "日本（にほん）",
+      "note": "示例条目：状态为玩不下去",
+      "cover": "",
+      "status": "玩不下去",
+      "startDate": "2025-06-16",
+      "endDate": "2025-06-20",
+      "rating": 2,
+      "playDateRaw": "",
+      "dlc": "",
+      "category": "single",
+      "classifyWhy": "示例",
+      "classifyConf": "high",
+      "payModel": "买断制",
+      "opStatus": "",
+      "commoner": "",
+      "f2pEval": "",
+      "genre": "动作",
+      "platform": "",
+      "tags": "",
+      "year": "2025",
+      "pvpForced": "",
+      "gameType": "",
+      "pending": false
+    },
+    {
+      "id": 3,
+      "name": "示例游戏丙（待核验）",
+      "english": "Sample Game Gamma",
+      "alias": "",
+      "studio": "示例工作室（Sample Studio）",
+      "publisher": "示例发行商（Sample Publisher）",
+      "releaseDate": "2026-03-01",
+      "region": "美国（United States）",
+      "note": "示例条目：故意缺少出坑日期以便演示未核验区",
+      "cover": "",
+      "status": "完成",
+      "startDate": "2026-03-02",
+      "endDate": "",
+      "rating": null,
+      "playDateRaw": "",
+      "dlc": "",
+      "category": "single",
+      "classifyWhy": "示例",
+      "classifyConf": "high",
+      "payModel": "买断制",
+      "opStatus": "",
+      "commoner": "",
+      "f2pEval": "",
+      "genre": "模拟",
+      "platform": "",
+      "tags": "",
+      "year": "2026",
+      "pvpForced": "",
+      "gameType": "",
+      "pending": true
+    }
+  ],
+  "coverHistory": {}
+}
